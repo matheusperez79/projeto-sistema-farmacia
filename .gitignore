@@ -13,6 +13,13 @@
 .idea/
 *.iml
 
-# Arquivos do Sistema
+# Arquivos do IDE VS Code (da sua imagem)
+.vscode/
+
+# Arquivos de Sistema
 .DS_Store
 Thumbs.db
+
+# Arquivos compactados (da sua imagem)
+*.zip
+*.rar
