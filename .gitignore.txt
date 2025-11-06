@@ -1,0 +1,18 @@
+# Arquivos compilados do Java
+*.class
+/bin/
+/out/
+/target/
+
+# Arquivos do IDE Eclipse
+.settings/
+.project
+.classpath
+
+# Arquivos do IDE IntelliJ
+.idea/
+*.iml
+
+# Arquivos do Sistema
+.DS_Store
+Thumbs.db
